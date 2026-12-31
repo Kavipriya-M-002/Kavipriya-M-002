@@ -2,7 +2,7 @@
 
 ### (Post-Graduate)
 
-I'm an M.Tech VLSI Design graduate from VIT, Vellore, with project experience in CMOS circuit design, low-power optimization, Verilog RTL development, and sensor fabrication. I'm interested in entry-level opportunities in Digital/Analog Design, RTL, and Semiconductor Fabrication.
+I'm an M.Tech VLSI Design graduate from VIT, Vellore, with project experience in CMOS circuit design, low-power optimization, Verilog RTL development, sensor fabrication, and wafer inspection, along with technical exposure to cleanroom processes. I'm interested in entry-level opportunities in Semiconductor Fabrication, RTL and Digital/Analog Design.
 
 ## 🔬 Technical Interests
 
