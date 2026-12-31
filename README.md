@@ -19,7 +19,7 @@ I'm an M.Tech VLSI Design graduate from VIT, Vellore, with project experience in
 - **Modeling & Simulation:** COMSOL Multiphysics
 - **Design Knowledge:** Static Timing Analysis (STA) Fundamentals, FPGA Prototyping (Altera DE2-115)
 - **Semiconductor Analysis:** Wafer Map Analysis, Defect Pattern Visualization, Wafer-Level Metrics
-- **Fabrication & Materials:** Hands-on exposure in Sensor Fabrication, Composite Material Handling (PVDF, Graphene)
+- **Fabrication & Materials:** Hands-on exposure in Sensor Fabrication, Composite Material Handling (PVDF, Graphene), Cleanroom Exposure (Basics)
 - **Programming:** Core Java, Python (Basics)
 - **Operating Systems:** Windows, Linux
 
